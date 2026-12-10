@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+  <channel>
+    <title>My Audio Articles</title>
+    <link>https://jay2784.github.io/article-feed-dev</link>
+    <description>Web articles read as podcast episodes.</description>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 06 Dec 2026 14:01:53 GMT</lastBuildDate>
+    <atom:link href="https://jay2784.github.io/article-feed-dev/feed.xml" rel="self" type="application/rss+xml"/>
+    <itunes:author>My Audio Articles</itunes:author>
+    <itunes:summary>Web articles read as podcast episodes.</itunes:summary>
+    <itunes:image href="https://jay2784.github.io/article-feed-dev/images/cover.jpg"/>
+  <item>
+    <title>The bitter lesson for agent memory — Deferring compression until query time (2/2)</title>
+    <link>https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</link>
+    <guid isPermaLink="false">epmxbwp6cw125e42p2</guid>
+    <pubDate>Sun, 06 Dec 2026 14:01:53 GMT</pubDate>
+    <description>Article from hatchery.build · part 2 of 2. Read the full article at https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</description>
+    <enclosure url="https://jay2784.github.io/article-feed-dev/episodes/epmxbwp6cw125e42p2/audio.mp3" length="4041070" type="audio/mpeg"/>
+    <itunes:duration>5:01</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-dev/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-dev/episodes/epmxbwp6cw125e42p2/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-dev/episodes/epmxbwp6cw125e42p2/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
+  <item>
+    <title>The bitter lesson for agent memory — A survey of memory systems (1/2)</title>
+    <link>https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</link>
+    <guid isPermaLink="false">epmxbwp6cw125e42p1</guid>
+    <pubDate>Sun, 06 Dec 2026 14:00:43 GMT</pubDate>
+    <description>Article from hatchery.build · part 1 of 2. Read the full article at https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</description>
+    <enclosure url="https://jay2784.github.io/article-feed-dev/episodes/epmxbwp6cw125e42p1/audio.mp3" length="9360993" type="audio/mpeg"/>
+    <itunes:duration>11:32</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-dev/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-dev/episodes/epmxbwp6cw125e42p1/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-dev/episodes/epmxbwp6cw125e42p1/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
+  <item>
+    <title>The bitter lesson for agent memory — Deferring compression until query time (2/2)</title>
+    <link>https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</link>
+    <guid isPermaLink="false">epmxbv12dkc994fap2</guid>
+    <pubDate>Sun, 06 Dec 2026 13:15:09 GMT</pubDate>
+    <description>Article from hatchery.build · part 2 of 2. Read the full article at https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</description>
+    <enclosure url="https://jay2784.github.io/article-feed-dev/episodes/epmxbv12dkc994fap2/audio.mp3" length="4054693" type="audio/mpeg"/>
+    <itunes:duration>5:01</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-dev/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-dev/episodes/epmxbv12dkc994fap2/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-dev/episodes/epmxbv12dkc994fap2/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
+  <item>
+    <title>The bitter lesson for agent memory — A survey of memory systems (1/2)</title>
+    <link>https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</link>
+    <guid isPermaLink="false">epmxbv12dkc994fap1</guid>
+    <pubDate>Sun, 06 Dec 2026 13:13:56 GMT</pubDate>
+    <description>Article from hatchery.build · part 1 of 2. Read the full article at https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</description>
+    <enclosure url="https://jay2784.github.io/article-feed-dev/episodes/epmxbv12dkc994fap1/audio.mp3" length="9295760" type="audio/mpeg"/>
+    <itunes:duration>11:30</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-dev/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-dev/episodes/epmxbv12dkc994fap1/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-dev/episodes/epmxbv12dkc994fap1/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
+  <item>
+    <title>The RSS Universe — Read-it-later (3/3)</title>
+    <link>https://toolbox.rss.here.now/</link>
+    <guid isPermaLink="false">epmxb3mwvke17d4ep3</guid>
+    <pubDate>Sun, 06 Dec 2026 00:31:20 GMT</pubDate>
+    <description>Article from toolbox.rss.here.now · part 3 of 3. Read the full article at https://toolbox.rss.here.now/</description>
+    <enclosure url="https://jay2784.github.io/article-feed-dev/episodes/epmxb3mwvke17d4ep3/audio.mp3" length="2980357" type="audio/mpeg"/>
+    <itunes:duration>3:45</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-dev/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-dev/episodes/epmxb3mwvke17d4ep3/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-dev/episodes/epmxb3mwvke17d4ep3/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
+  <item>
+    <title>The RSS Universe — Desktop &amp; mobile readers (2/3)</title>
+    <link>https://toolbox.rss.here.now/</link>
+    <guid isPermaLink="false">epmxb3mwvke17d4ep2</guid>
+    <pubDate>Sun, 06 Dec 2026 00:30:21 GMT</pubDate>
+    <description>Article from toolbox.rss.here.now · part 2 of 3. Read the full article at https://toolbox.rss.here.now/</description>
+    <enclosure url="https://jay2784.github.io/article-feed-dev/episodes/epmxb3mwvke17d4ep2/audio.mp3" length="9062745" type="audio/mpeg"/>
+    <itunes:duration>11:37</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-dev/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-dev/episodes/epmxb3mwvke17d4ep2/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-dev/episodes/epmxb3mwvke17d4ep2/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
+  <item>
+    <title>The RSS Universe — What&apos;s new (1/3)</title>
+    <link>https://toolbox.rss.here.now/</link>
+    <guid isPermaLink="false">epmxb3mwvke17d4ep1</guid>
+    <pubDate>Sun, 06 Dec 2026 00:27:19 GMT</pubDate>
+    <description>Article from toolbox.rss.here.now · part 1 of 3. Read the full article at https://toolbox.rss.here.now/</description>
+    <enclosure url="https://jay2784.github.io/article-feed-dev/episodes/epmxb3mwvke17d4ep1/audio.mp3" length="9907342" type="audio/mpeg"/>
+    <itunes:duration>12:30</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-dev/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-dev/episodes/epmxb3mwvke17d4ep1/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-dev/episodes/epmxb3mwvke17d4ep1/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
+  </channel>
+</rss>
