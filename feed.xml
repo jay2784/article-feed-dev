@@ -5,11 +5,24 @@
     <link>https://jay2784.github.io/article-feed-dev</link>
     <description>Web articles read as podcast episodes.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 16:28:03 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 17:04:42 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-dev/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>My Audio Articles</itunes:author>
     <itunes:summary>Web articles read as podcast episodes.</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-dev/images/cover.jpg"/>
+  <item>
+    <title>Marco Arment (@marcoarment@mastodon.social)</title>
+    <link>https://mastodon.social/@marcoarment/117804529493248057</link>
+    <guid isPermaLink="false">epmxt8mhw1fe243f</guid>
+    <pubDate>Fri, 18 Dec 2026 17:04:42 GMT</pubDate>
+    <description>Article from mastodon.social. Read the full article at https://mastodon.social/@marcoarment/117804529493248057</description>
+    <enclosure url="https://jay2784.github.io/article-feed-dev/episodes/epmxt8mhw1fe243f/audio.mp3" length="2231480" type="audio/mpeg"/>
+    <itunes:duration>2:49</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-dev/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-dev/episodes/epmxt8mhw1fe243f/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-dev/episodes/epmxt8mhw1fe243f/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>What Should Students of Machine Learning Still Learn? — Part 5 (5/5)</title>
     <link>https://arxiv.org/pdf/2612.28743</link>
@@ -21,19 +34,6 @@
     <itunes:image href="https://jay2784.github.io/article-feed-dev/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-dev/episodes/epmxt6uapsed4af5p5/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-dev/episodes/epmxt6uapsed4af5p5/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>What Should Students of Machine Learning Still Learn? — Part 4 (4/5)</title>
-    <link>https://arxiv.org/pdf/2612.28743</link>
-    <guid isPermaLink="false">epmxt6uapsed4af5p4</guid>
-    <pubDate>Fri, 18 Dec 2026 16:24:19 GMT</pubDate>
-    <description>Article from arxiv.org · part 4 of 5. Read the full article at https://arxiv.org/pdf/2612.28743</description>
-    <enclosure url="https://jay2784.github.io/article-feed-dev/episodes/epmxt6uapsed4af5p4/audio.mp3" length="6818095" type="audio/mpeg"/>
-    <itunes:duration>8:36</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-dev/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-dev/episodes/epmxt6uapsed4af5p4/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-dev/episodes/epmxt6uapsed4af5p4/transcript" type="text/html"/>
     <itunes:explicit>no</itunes:explicit>
   </item>
   </channel>
