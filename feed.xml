@@ -5,11 +5,24 @@
     <link>https://jay2784.github.io/article-feed-dev</link>
     <description>Web articles read as podcast episodes.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 17:08:40 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 19:46:35 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-dev/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>My Audio Articles</itunes:author>
     <itunes:summary>Web articles read as podcast episodes.</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-dev/images/cover.jpg"/>
+  <item>
+    <title>Our buildings really have grown uglier</title>
+    <link>https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture</link>
+    <guid isPermaLink="false">epmxw93rneea0e71</guid>
+    <pubDate>Sun, 20 Dec 2026 19:46:35 GMT</pubDate>
+    <description>Article from www.worksinprogress.news. Read the full article at https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture</description>
+    <enclosure url="https://jay2784.github.io/article-feed-dev/episodes/epmxw93rneea0e71/audio.mp3" length="18312956" type="audio/mpeg"/>
+    <itunes:duration>21:07</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-dev/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-dev/episodes/epmxw93rneea0e71/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-dev/episodes/epmxw93rneea0e71/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>Marco Arment (@marcoarment@mastodon.social)</title>
     <link>https://mastodon.social/@marcoarment/117804529493248057</link>
@@ -21,19 +34,6 @@
     <itunes:image href="https://jay2784.github.io/article-feed-dev/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-dev/episodes/epmxt8rrll3e6589/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-dev/episodes/epmxt8rrll3e6589/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>Marco Arment (@marcoarment@mastodon.social)</title>
-    <link>https://mastodon.social/@marcoarment/117804529493248057</link>
-    <guid isPermaLink="false">epmxt8nt4le26fad</guid>
-    <pubDate>Fri, 18 Dec 2026 17:05:42 GMT</pubDate>
-    <description>Article from mastodon.social. Read the full article at https://mastodon.social/@marcoarment/117804529493248057</description>
-    <enclosure url="https://jay2784.github.io/article-feed-dev/episodes/epmxt8nt4le26fad/audio.mp3" length="2276892" type="audio/mpeg"/>
-    <itunes:duration>2:54</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-dev/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-dev/episodes/epmxt8nt4le26fad/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-dev/episodes/epmxt8nt4le26fad/transcript" type="text/html"/>
     <itunes:explicit>no</itunes:explicit>
   </item>
   </channel>
