@@ -5,11 +5,24 @@
     <link>https://jay2784.github.io/article-feed-dev</link>
     <description>Web articles read as podcast episodes.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:12:22 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 01:24:25 GMT</lastBuildDate>
     <atom:link href="https://jay2784.github.io/article-feed-dev/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>My Audio Articles</itunes:author>
     <itunes:summary>Web articles read as podcast episodes.</itunes:summary>
     <itunes:image href="https://jay2784.github.io/article-feed-dev/images/cover.jpg"/>
+  <item>
+    <title>Neon vs Opus: we measured what benchmarks can’t tell you</title>
+    <link>https://devin.ai/blog/neon-vs-opus</link>
+    <guid isPermaLink="false">epmy0vn37lcd7e76</guid>
+    <pubDate>Thu, 24 Dec 2026 01:24:25 GMT</pubDate>
+    <description>Article from devin.ai. Read the full article at https://devin.ai/blog/neon-vs-opus</description>
+    <enclosure url="https://jay2784.github.io/article-feed-dev/episodes/epmy0vn37lcd7e76/audio.mp3" length="6003412" type="audio/mpeg"/>
+    <itunes:duration>7:36</itunes:duration>
+    <itunes:image href="https://jay2784.github.io/article-feed-dev/images/cover.jpg"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-dev/episodes/epmy0vn37lcd7e76/transcript.vtt" type="text/vtt"/>
+    <podcast:transcript url="https://jay2784.github.io/article-feed-dev/episodes/epmy0vn37lcd7e76/transcript" type="text/html"/>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
   <item>
     <title>Anthropic&apos;s &quot;shadow company&quot; of AI agents shows just how weird the future of work could get</title>
     <link>https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/</link>
@@ -21,19 +34,6 @@
     <itunes:image href="https://jay2784.github.io/article-feed-dev/images/cover.jpg"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-dev/episodes/epmy0t3dqg883f10/transcript.vtt" type="text/vtt"/>
     <podcast:transcript url="https://jay2784.github.io/article-feed-dev/episodes/epmy0t3dqg883f10/transcript" type="text/html"/>
-    <itunes:explicit>no</itunes:explicit>
-  </item>
-  <item>
-    <title>Our buildings really have grown uglier</title>
-    <link>https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture</link>
-    <guid isPermaLink="false">epmxw93rneea0e71</guid>
-    <pubDate>Sun, 20 Dec 2026 19:46:35 GMT</pubDate>
-    <description>Article from www.worksinprogress.news. Read the full article at https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture</description>
-    <enclosure url="https://jay2784.github.io/article-feed-dev/episodes/epmxw93rneea0e71/audio.mp3" length="18312956" type="audio/mpeg"/>
-    <itunes:duration>22:48</itunes:duration>
-    <itunes:image href="https://jay2784.github.io/article-feed-dev/images/cover.jpg"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-dev/episodes/epmxw93rneea0e71/transcript.vtt" type="text/vtt"/>
-    <podcast:transcript url="https://jay2784.github.io/article-feed-dev/episodes/epmxw93rneea0e71/transcript" type="text/html"/>
     <itunes:explicit>no</itunes:explicit>
   </item>
   </channel>
